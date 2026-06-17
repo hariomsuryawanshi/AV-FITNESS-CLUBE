@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta name="robots" content="noindex, follow">
+    <meta content="#131408" name="theme-color">
+    <title>Terms of Service | AV FITNESS HUB</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-container": "#d9ef00",
+                        "primary": "#ffffff",
+                        "on-surface-variant": "#c7c9ab",
+                        "surface": "#131408",
+                        "background": "#131408",
+                        "on-background": "#e4e4ce",
+                        "primary-fixed": "#d9ef00",
+                        "on-primary-fixed": "#1a1e00"
+                    },
+                    "fontFamily": {
+                        "display-md": ["Bebas Neue"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0A0A0A;
+            color: #e4e4ce;
+        }
+        .noise-bg {
+            background-image: url("https://www.transparenttextures.com/patterns/carbon-fibre.png");
+            opacity: 0.05;
+        }
+        .glass-card {
+            background: rgba(17, 17, 17, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
+</head>
+<body class="font-body-md min-h-screen flex flex-col justify-between">
+    <div class="absolute inset-0 noise-bg z-0 pointer-events-none"></div>
+
+    <!-- TopNavBar -->
+    <nav class="fixed top-0 w-full z-50 bg-surface border-b border-white/10 py-4" id="navbar">
+        <div class="flex justify-between items-center px-6 md:px-10 max-w-[1280px] mx-auto">
+            <a href="index.html" class="font-display-md text-[28px] md:text-3xl text-primary-fixed tracking-wider">AV FITNESS HUB</a>
+            <a href="index.html" class="text-on-surface-variant hover:text-primary-fixed transition-colors font-bold text-sm uppercase tracking-wider flex items-center space-x-2">
+                <span class="material-symbols-outlined text-lg">arrow_back</span>
+                <span>Back to Home</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="relative z-10 max-w-[800px] mx-auto px-6 pt-32 pb-24 flex-grow">
+        <h1 class="font-display-md text-5xl md:text-6xl text-primary-fixed mb-4">TERMS OF SERVICE</h1>
+        <p class="text-on-surface-variant text-sm mb-12">Last Updated: June 17, 2026</p>
+
+        <div class="space-y-8 text-on-surface/90 leading-relaxed font-body-md">
+            <section class="space-y-4">
+                <h2 class="text-xl font-bold text-white tracking-wide uppercase">1. Acceptance of Terms</h2>
+                <p>
+                    By registering at AV FITNESS HUB, accessing our premises, or using our facilities, you agree to be bound by these Terms of Service. If you do not agree, please do not register for our programs or access the facility.
+                </p>
+            </section>
+
+            <section class="space-y-4">
+                <h2 class="text-xl font-bold text-white tracking-wide uppercase">2. Gym Access & Conduct</h2>
+                <p>
+                    Members are required to follow rules to maintain a professional, motivating, and clean atmosphere:
+                </p>
+                <ul class="list-disc pl-6 space-y-2 text-on-surface-variant">
+                    <li>Proper sports attire and clean athletic footwear are required at all times.</li>
+                    <li>Always re-rack dumbbells and plates after you finish your reps.</li>
+                    <li>Respect all trainers, staff, and fellow members. Cleanliness and high hygiene standards must be observed.</li>
+                </ul>
+            </section>
+
+            <section class="space-y-4">
+                <h2 class="text-xl font-bold text-white tracking-wide uppercase">3. Membership Plans & Fees</h2>
+                <p>
+                    We offer three primary membership tiers:
+                </p>
+                <ul class="list-disc pl-6 space-y-2 text-on-surface-variant">
+                    <li><strong>Basic:</strong> ₹1,500/Month. Gym access and general training.</li>
+                    <li><strong>Pro:</strong> ₹4,000/Quarter. Includes steam bath, 2 PT sessions, and custom diet plans.</li>
+                    <li><strong>Elite:</strong> ₹12,000/Year. Includes unlimited PT sessions, supplement discounts, and personal locker.</li>
+                </ul>
+                <p class="mt-4">
+                    All membership fees are non-refundable. Monthly plans expire exactly 30 days from registration date.
+                </p>
+            </section>
+
+            <section class="space-y-4">
+                <h2 class="text-xl font-bold text-white tracking-wide uppercase">4. Physical Training & Health Disclaimer</h2>
+                <p>
+                    Physical training involves intensive exercise. Members acknowledge that they are in good health and have no pre-existing conditions that prevent them from participating safely. AV FITNESS HUB and trainer Avinash Sir are not liable for accidental injuries, strains, or personal health incidents resulting from training program participation. We strongly suggest discussing training with a physician before starting heavy conditioning.
+                </p>
+            </section>
+
+            <section class="space-y-4">
+                <h2 class="text-xl font-bold text-white tracking-wide uppercase">5. Revisions to Terms</h2>
+                <p>
+                    AV FITNESS HUB reserves the right to amend membership fees, gym timings (morning and evening slots), or the code of conduct at any time. Notice of revisions will be posted inside the gym premises or shared with members via active WhatsApp notification channels.
+                </p>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface dark:bg-surface-container-lowest w-full relative border-t-4 border-primary-fixed flex flex-col items-center py-8 px-6 space-y-4 z-10">
+        <div class="font-display-md text-3xl text-primary-fixed">AV FITNESS HUB</div>
+        <div class="flex flex-wrap justify-center gap-6 text-sm text-on-surface-variant">
+            <a class="hover:text-primary-fixed transition-colors" href="privacy.html">Privacy Policy</a>
+            <a class="text-primary-fixed hover:underline" href="terms.html">Terms of Service</a>
+            <a class="hover:text-primary-fixed transition-colors" href="cookies.html">Cookie Policy</a>
+        </div>
+        <p class="text-xs text-on-surface-variant text-center">© 2026 AV FITNESS HUB. ALL RIGHTS RESERVED.</p>
+    </footer>
+</body>
+</html>
