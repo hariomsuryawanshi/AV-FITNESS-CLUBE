@@ -116,6 +116,25 @@
             background-color: #0A0A0A;
             color: #e4e4ce;
             overflow-x: hidden;
+            -webkit-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+        *, *::before, *::after {
+            -webkit-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+        input, textarea, select, p, h1, h2, h3, h4, h5, h6, span, a, li, blockquote {
+            -webkit-user-select: text;
+            -ms-user-select: text;
+            user-select: text;
+        }
+        button, a, [role="button"] {
+            -webkit-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
         }
         .noise-bg {
             background-image: url("https://www.transparenttextures.com/patterns/carbon-fibre.png");
