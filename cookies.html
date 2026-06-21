@@ -4,7 +4,8 @@
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta name="robots" content="noindex, follow">
-    <meta content="#131408" name="theme-color">
+    <meta content="#121212" name="theme-color">
+    <link rel="icon" type="image/jpeg" href="images/logo.jpg">
     <title>Cookie Policy | AV FITNESS HUB</title>
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
@@ -15,14 +16,14 @@
             theme: {
                 extend: {
                     "colors": {
-                        "primary-container": "#d9ef00",
+                        "primary-container": "#FFC107",
                         "primary": "#ffffff",
-                        "on-surface-variant": "#c7c9ab",
-                        "surface": "#131408",
-                        "background": "#131408",
-                        "on-background": "#e4e4ce",
-                        "primary-fixed": "#d9ef00",
-                        "on-primary-fixed": "#1a1e00"
+                        "on-surface-variant": "#A5A5A5",
+                        "surface": "#121212",
+                        "background": "#121212",
+                        "on-background": "#F5F5F5",
+                        "primary-fixed": "#FF5722",
+                        "on-primary-fixed": "#FFFFFF"
                     },
                     "fontFamily": {
                         "display-md": ["Bebas Neue"],
@@ -36,7 +37,7 @@
     <style>
         body {
             background-color: #0A0A0A;
-            color: #e4e4ce;
+            color: #F5F5F5;
         }
         .noise-bg {
             background-image: url("https://www.transparenttextures.com/patterns/carbon-fibre.png");
@@ -55,7 +56,10 @@
     <!-- TopNavBar -->
     <nav class="fixed top-0 w-full z-50 bg-surface border-b border-white/10 py-4" id="navbar">
         <div class="flex justify-between items-center px-6 md:px-10 max-w-[1280px] mx-auto">
-            <a href="index.html" class="font-display-md text-[28px] md:text-3xl text-primary-fixed tracking-wider">AV FITNESS HUB</a>
+            <a href="index.html" class="flex items-center space-x-3 group">
+                <img src="images/logo.jpg" alt="AV Fitness Hub Logo" class="h-8 w-8 object-contain rounded-full border border-primary-fixed/30 transition-transform group-hover:scale-105">
+                <span class="font-display-md text-[24px] md:text-3xl text-primary-fixed tracking-wider">AV FITNESS HUB</span>
+            </a>
             <a href="index.html" class="text-on-surface-variant hover:text-primary-fixed transition-colors font-bold text-sm uppercase tracking-wider flex items-center space-x-2">
                 <span class="material-symbols-outlined text-lg">arrow_back</span>
                 <span>Back to Home</span>
@@ -105,7 +109,10 @@
 
     <!-- Footer -->
     <footer class="bg-surface dark:bg-surface-container-lowest w-full relative border-t-4 border-primary-fixed flex flex-col items-center py-8 px-6 space-y-4 z-10">
-        <div class="font-display-md text-3xl text-primary-fixed">AV FITNESS HUB</div>
+        <div class="flex flex-col items-center space-y-2">
+            <img src="images/logo.jpg" alt="AV Fitness Hub Logo" class="h-12 w-12 object-contain rounded-full border border-primary-fixed/30 shadow-md">
+            <div class="font-display-md text-3xl text-primary-fixed">AV FITNESS HUB</div>
+        </div>
         <div class="flex flex-wrap justify-center gap-6 text-sm text-on-surface-variant">
             <a class="hover:text-primary-fixed transition-colors" href="privacy.html">Privacy Policy</a>
             <a class="hover:text-primary-fixed transition-colors" href="terms.html">Terms of Service</a>

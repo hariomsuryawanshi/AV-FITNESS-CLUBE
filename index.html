@@ -9,7 +9,8 @@
 <meta property="og:description" content="Get premium gym training, expert guidance, zumba, cardio, and yoga classes at AV FITNESS HUB in Chakan. Led by Avinash Sir.">
 <meta property="og:image" content="images/about_gym.jpg">
 <meta property="og:type" content="website">
-<meta content="#131408" name="theme-color">
+<meta content="#121212" name="theme-color">
+<link rel="icon" type="image/jpeg" href="images/logo.jpg">
 <title>AV FITNESS HUB | Chakan's Premier Fitness Destination</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
@@ -22,48 +23,48 @@
                 extend: {
                     "colors": {
                         "on-error-container": "#ffdad6",
-                        "primary-container": "#d9ef00",
+                        "primary-container": "#FFC107",
                         "primary": "#ffffff",
-                        "on-surface-variant": "#c7c9ab",
-                        "surface-container-highest": "#353627",
+                        "on-surface-variant": "#A5A5A5",
+                        "surface-container-highest": "#2D2D2D",
                         "tertiary-fixed": "#c6e9f0",
-                        "on-surface": "#e4e4ce",
-                        "surface-container-high": "#2a2b1d",
-                        "inverse-primary": "#5a6400",
-                        "primary-fixed-dim": "#bed100",
+                        "on-surface": "#F5F5F5",
+                        "surface-container-high": "#222222",
+                        "inverse-primary": "#BF360C",
+                        "primary-fixed-dim": "#E64A19",
                         "on-tertiary-fixed": "#001f24",
-                        "surface": "#131408",
+                        "surface": "#121212",
                         "secondary-fixed-dim": "#ffb4a2",
-                        "surface-container": "#1f2113",
-                        "inverse-on-surface": "#303123",
+                        "surface-container": "#1A1A1A",
+                        "inverse-on-surface": "#2D2D2D",
                         "on-secondary-fixed": "#3c0700",
                         "on-tertiary-fixed-variant": "#2b4c51",
-                        "on-primary-fixed": "#1a1e00",
-                        "surface-dim": "#131408",
+                        "on-primary-fixed": "#FFFFFF",
+                        "surface-dim": "#121212",
                         "secondary-fixed": "#ffdad2",
                         "on-secondary-fixed-variant": "#8a1c00",
                         "on-tertiary": "#13353b",
-                        "secondary-container": "#ff562d",
-                        "outline-variant": "#464832",
-                        "surface-tint": "#bed100",
-                        "background": "#131408",
-                        "on-background": "#e4e4ce",
+                        "secondary-container": "#FF5722",
+                        "outline-variant": "#3D3D3D",
+                        "surface-tint": "#FF5722",
+                        "background": "#0A0A0A",
+                        "on-background": "#F5F5F5",
                         "error": "#ffb4ab",
-                        "surface-container-low": "#1b1d0f",
+                        "surface-container-low": "#161616",
                         "on-tertiary-container": "#496a70",
-                        "on-primary-container": "#606a00",
-                        "on-primary": "#2e3300",
-                        "inverse-surface": "#e4e4ce",
+                        "on-primary-container": "#3E2723",
+                        "on-primary": "#000000",
+                        "inverse-surface": "#F5F5F5",
                         "on-error": "#690005",
-                        "outline": "#919378",
+                        "outline": "#7D7D7D",
                         "tertiary-fixed-dim": "#aaccd3",
-                        "secondary": "#ffb4a2",
-                        "surface-container-lowest": "#0e0f04",
-                        "primary-fixed": "#d9ef00",
+                        "secondary": "#FF8A65",
+                        "surface-container-lowest": "#080808",
+                        "primary-fixed": "#FF5722",
                         "on-secondary": "#621100",
-                        "surface-variant": "#353627",
-                        "surface-bright": "#393a2b",
-                        "on-primary-fixed-variant": "#434b00",
+                        "surface-variant": "#2D2D2D",
+                        "surface-bright": "#333333",
+                        "on-primary-fixed-variant": "#D84315",
                         "on-secondary-container": "#560e00",
                         "tertiary": "#ffffff",
                         "tertiary-container": "#c6e9f0",
@@ -114,7 +115,7 @@
         }
         body {
             background-color: #0A0A0A;
-            color: #e4e4ce;
+            color: #F5F5F5;
             overflow-x: hidden;
             -webkit-user-select: none;
             -ms-user-select: none;
@@ -146,7 +147,7 @@
             border: 1px solid rgba(255, 255, 255, 0.05);
         }
         .glow-hover:hover {
-            box-shadow: 0 0 20px rgba(232, 255, 0, 0.2);
+            box-shadow: 0 0 20px rgba(255, 87, 34, 0.35);
         }
         .reveal {
             opacity: 0;
@@ -161,21 +162,25 @@
 </head>
 <body class="font-body-md">
 <!-- Mobile Nav Overlay -->
-<div class="fixed inset-0 z-[60] bg-surface flex flex-col items-center justify-center space-y-8 hidden md:hidden" id="mobile-menu">
+<div class="fixed inset-0 z-[60] bg-surface flex flex-col items-center justify-center space-y-6 hidden md:hidden" id="mobile-menu">
 <button class="absolute top-8 right-8 text-primary-fixed" id="close-menu">
 <span class="material-symbols-outlined text-4xl">close</span>
 </button>
+<img src="images/logo.jpg" alt="AV Fitness Hub Logo" class="h-24 w-24 object-contain rounded-full border-2 border-primary-fixed/40 shadow-lg">
 <a class="font-headline-lg-mobile text-headline-lg-mobile text-primary-fixed" href="#home">Home</a>
 <a class="font-headline-lg-mobile text-headline-lg-mobile text-primary-fixed" href="#about">About</a>
 <a class="font-headline-lg-mobile text-headline-lg-mobile text-primary-fixed" href="#classes">Classes</a>
 <a class="font-headline-lg-mobile text-headline-lg-mobile text-primary-fixed" href="#gallery">Gallery</a>
 <a class="font-headline-lg-mobile text-headline-lg-mobile text-primary-fixed" href="#contact">Contact</a>
-<a class="bg-primary-fixed text-on-primary-fixed px-8 py-4 font-headline-lg-mobile text-headline-lg-mobile" href="#">JOIN NOW</a>
+<a class="bg-primary-fixed text-on-primary-fixed px-8 py-4 font-headline-lg-mobile text-headline-lg-mobile" href="#contact">JOIN NOW</a>
 </div>
 <!-- TopNavBar -->
 <nav class="fixed top-0 w-full z-50 bg-surface/70 backdrop-blur-xl border-b border-white/10 transition-all duration-300" id="navbar">
 <div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-stack-sm max-w-container-max mx-auto">
-<div class="font-display-md text-[32px] md:text-display-md text-primary-fixed">AV FITNESS HUB</div>
+<a class="flex items-center space-x-3 group" href="#home">
+<img src="images/logo.jpg" alt="AV Fitness Hub Logo" class="h-10 w-10 object-contain rounded-full border border-primary-fixed/30 transition-transform group-hover:scale-105">
+<span class="font-display-md text-[32px] md:text-display-md text-primary-fixed tracking-wider">AV FITNESS HUB</span>
+</a>
 <div class="hidden md:flex items-center space-x-gutter font-body-md text-body-md uppercase tracking-wider">
 <a class="text-primary-fixed font-bold border-b-2 border-primary-fixed pb-1" href="#home">Home</a>
 <a class="text-on-surface-variant hover:text-primary-fixed transition-colors" href="#about">About</a>
@@ -185,7 +190,7 @@
 <a class="text-on-surface-variant hover:text-primary-fixed transition-colors" href="#contact">Contact</a>
 </div>
 <div class="flex items-center space-x-4">
-<a class="hidden md:block bg-primary-fixed text-on-primary-fixed px-6 py-2 font-label-md tracking-widest hover:opacity-80 transition-opacity active:scale-95" href="#">JOIN NOW</a>
+<a class="hidden md:block bg-primary-fixed text-on-primary-fixed px-6 py-2 font-label-md tracking-widest hover:opacity-80 transition-opacity active:scale-95" href="#contact">JOIN NOW</a>
 <button class="md:hidden text-primary-fixed" id="open-menu">
 <span class="material-symbols-outlined text-4xl">menu</span>
 </button>
@@ -349,92 +354,180 @@
 <div class="text-center mb-16 reveal active">
 <span class="font-label-md text-primary-fixed tracking-[0.2em] uppercase">MEMBERSHIP</span>
 <h2 class="mt-4 font-headline-lg text-headline-lg md:text-[48px] uppercase">PRICING PLANS</h2>
+<p class="text-on-surface-variant mt-2 font-body-md max-w-xl mx-auto">Select a plan that fits your goals. Special packages and coaching add-ons available.</p>
 </div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter items-stretch">
-<!-- Basic Plan -->
-<div class="reveal glass-card p-8 flex flex-col hover:-translate-y-2 transition-all duration-300 active">
-<div class="mb-8">
-<h3 class="font-headline-lg text-2xl uppercase mb-2">BASIC</h3>
-<div class="flex items-baseline gap-1">
-<span class="text-4xl font-stats-number text-primary-fixed">₹1,500</span>
-<span class="text-on-surface-variant font-label-md">/MO</span>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter items-stretch mb-16">
+<!-- Male Plan Card -->
+<div class="reveal glass-card p-8 flex flex-col justify-between hover:-translate-y-2 transition-all duration-300 border border-white/5 active">
+    <div>
+        <div class="flex items-center justify-between mb-6">
+            <h3 class="font-headline-lg text-2xl uppercase tracking-wider text-white">MALE PLAN</h3>
+            <span class="material-symbols-outlined text-primary-fixed text-3xl">man</span>
+        </div>
+        <div class="space-y-4">
+            <div class="flex justify-between items-center py-3 border-b border-white/5">
+                <span class="text-on-surface-variant font-medium">1 Month</span>
+                <span class="text-2xl font-stats-number text-white">₹1,100</span>
+            </div>
+            <div class="flex justify-between items-center py-3 border-b border-white/5">
+                <span class="text-on-surface-variant font-medium">3 Months</span>
+                <span class="text-2xl font-stats-number text-white">₹3,000</span>
+            </div>
+            <div class="flex justify-between items-center py-3 border-b border-white/5">
+                <span class="text-on-surface-variant font-medium">6 Months</span>
+                <span class="text-2xl font-stats-number text-white">₹4,200</span>
+            </div>
+            <div class="flex justify-between items-center py-3 border-b border-white/5 relative">
+                <div class="flex flex-col">
+                    <span class="text-primary-fixed font-bold">1 Year</span>
+                    <span class="text-[10px] text-primary-container uppercase tracking-widest font-semibold">1 Diet Plan Free</span>
+                </div>
+                <span class="text-3xl font-stats-number text-primary-fixed">₹6,000</span>
+            </div>
+        </div>
+    </div>
+    <button onclick="selectMembership('Male Gym Membership', 'Male 1 Year Plan (₹6,000)')" class="mt-8 w-full bg-primary-fixed text-on-primary-fixed py-4 text-center font-label-md tracking-widest glow-hover transition-all cursor-pointer font-bold rounded-lg uppercase">Select Male Plan</button>
+</div>
+
+<!-- Female Plan Card -->
+<div class="reveal glass-card p-8 flex flex-col justify-between hover:-translate-y-2 transition-all duration-300 border border-white/5 active">
+    <div>
+        <div class="flex items-center justify-between mb-6">
+            <h3 class="font-headline-lg text-2xl uppercase tracking-wider text-white">FEMALE PLAN</h3>
+            <span class="material-symbols-outlined text-primary-fixed text-3xl">woman</span>
+        </div>
+        <div class="space-y-4">
+            <div class="flex justify-between items-center py-3 border-b border-white/5">
+                <span class="text-on-surface-variant font-medium">1 Month</span>
+                <span class="text-2xl font-stats-number text-white">₹1,100</span>
+            </div>
+            <div class="flex justify-between items-center py-3 border-b border-white/5">
+                <span class="text-on-surface-variant font-medium">3 Months</span>
+                <span class="text-2xl font-stats-number text-white">₹3,000</span>
+            </div>
+            <div class="flex justify-between items-center py-3 border-b border-white/5">
+                <span class="text-on-surface-variant font-medium">6 Months</span>
+                <span class="text-2xl font-stats-number text-white">₹3,800</span>
+            </div>
+            <div class="flex justify-between items-center py-3 border-b border-white/5 relative">
+                <div class="flex flex-col">
+                    <span class="text-primary-fixed font-bold">1 Year</span>
+                    <span class="text-[10px] text-primary-container uppercase tracking-widest font-semibold">1 Diet Plan Free</span>
+                </div>
+                <span class="text-3xl font-stats-number text-primary-fixed">₹5,000</span>
+            </div>
+        </div>
+    </div>
+    <button onclick="selectMembership('Female Gym Membership', 'Female 1 Year Plan (₹5,000)')" class="mt-8 w-full bg-primary-fixed text-on-primary-fixed py-4 text-center font-label-md tracking-widest glow-hover transition-all cursor-pointer font-bold rounded-lg uppercase">Select Female Plan</button>
+</div>
+
+<!-- Couple Plan Card -->
+<div class="reveal glass-card p-8 flex flex-col justify-between hover:-translate-y-2 transition-all duration-300 border-2 border-primary-container/30 shadow-[0_0_30px_rgba(255,193,7,0.05)] relative active">
+    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary-container text-black px-4 py-1 font-label-md text-xs tracking-widest rounded-full font-bold uppercase">Best Value</div>
+    <div>
+        <div class="flex items-center justify-between mb-6">
+            <h3 class="font-headline-lg text-2xl uppercase tracking-wider text-white">COUPLE PLAN</h3>
+            <span class="material-symbols-outlined text-primary-container text-3xl">people</span>
+        </div>
+        <div class="space-y-4">
+            <div class="flex justify-between items-center py-3 border-b border-white/5 opacity-40">
+                <span class="text-on-surface-variant font-medium">1 Month</span>
+                <span class="text-sm font-label-md uppercase tracking-wider text-on-surface-variant">N/A</span>
+            </div>
+            <div class="flex justify-between items-center py-3 border-b border-white/5 opacity-40">
+                <span class="text-on-surface-variant font-medium">3 Months</span>
+                <span class="text-sm font-label-md uppercase tracking-wider text-on-surface-variant">N/A</span>
+            </div>
+            <div class="flex justify-between items-center py-3 border-b border-white/5">
+                <span class="text-on-surface-variant font-medium">6 Months</span>
+                <span class="text-2xl font-stats-number text-white">₹7,000</span>
+            </div>
+            <div class="flex justify-between items-center py-3 border-b border-white/5 relative">
+                <div class="flex flex-col">
+                    <span class="text-primary-fixed font-bold">1 Year</span>
+                    <span class="text-[10px] text-primary-container uppercase tracking-widest font-semibold">1 Diet Plan Free</span>
+                </div>
+                <span class="text-3xl font-stats-number text-primary-fixed">₹9,000</span>
+            </div>
+        </div>
+    </div>
+    <button onclick="selectMembership('Couple Gym Membership', 'Couple 1 Year Plan (₹9,000)')" class="mt-8 w-full bg-primary-container text-black py-4 text-center font-label-md tracking-widest hover:opacity-90 transition-opacity cursor-pointer font-bold rounded-lg uppercase">Select Couple Plan</button>
 </div>
 </div>
-<ul class="space-y-4 mb-12 flex-grow">
-<li class="flex items-center gap-3 text-on-surface-variant">
-<span class="material-symbols-outlined text-primary-fixed text-xl">check_circle</span>
-<span class="font-body-md">Gym Access</span>
-</li>
-<li class="flex items-center gap-3 text-on-surface-variant">
-<span class="material-symbols-outlined text-primary-fixed text-xl">check_circle</span>
-<span class="font-body-md">General Training</span>
-</li>
-<li class="flex items-center gap-3 text-on-surface-variant">
-<span class="material-symbols-outlined text-primary-fixed text-xl">check_circle</span>
-<span class="font-body-md">Locker Room</span>
-</li>
-</ul>
-<a class="w-full border border-primary-fixed text-primary-fixed py-4 text-center font-label-md tracking-widest hover:bg-primary-fixed/10 transition-colors" href="#contact">SELECT PLAN</a>
-</div>
-<!-- Pro Plan (Featured) -->
-<div class="reveal glass-card p-8 flex flex-col border-primary-fixed/40 relative hover:-translate-y-2 transition-all duration-300 shadow-[0_0_30px_rgba(217,239,0,0.1)] active">
-<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary-fixed text-on-primary-fixed px-4 py-1 font-label-md text-xs tracking-widest rounded-full">BEST VALUE</div>
-<div class="mb-8">
-<h3 class="font-headline-lg text-2xl uppercase mb-2 text-primary-fixed">PRO</h3>
-<div class="flex items-baseline gap-1">
-<span class="text-4xl font-stats-number text-primary-fixed">₹4,000</span>
-<span class="text-on-surface-variant font-label-md">/QUARTER</span>
-</div>
-</div>
-<ul class="space-y-4 mb-12 flex-grow">
-<li class="flex items-center gap-3 text-on-surface">
-<span class="material-symbols-outlined text-primary-fixed text-xl">check_circle</span>
-<span class="font-body-md">All Basic Features</span>
-</li>
-<li class="flex items-center gap-3 text-on-surface">
-<span class="material-symbols-outlined text-primary-fixed text-xl">check_circle</span>
-<span class="font-body-md">Steam Bath</span>
-</li>
-<li class="flex items-center gap-3 text-on-surface">
-<span class="material-symbols-outlined text-primary-fixed text-xl">check_circle</span>
-<span class="font-body-md">2 PT Sessions</span>
-</li>
-<li class="flex items-center gap-3 text-on-surface">
-<span class="material-symbols-outlined text-primary-fixed text-xl">check_circle</span>
-<span class="font-body-md">Diet Plan</span>
-</li>
-</ul>
-<a class="w-full bg-primary-fixed text-on-primary-fixed py-4 text-center font-label-md tracking-widest glow-hover transition-all" href="#contact">SELECT PLAN</a>
-</div>
-<!-- Elite Plan -->
-<div class="reveal glass-card p-8 flex flex-col hover:-translate-y-2 transition-all duration-300 active">
-<div class="mb-8">
-<h3 class="font-headline-lg text-2xl uppercase mb-2">ELITE</h3>
-<div class="flex items-baseline gap-1">
-<span class="text-4xl font-stats-number text-primary-fixed">₹12,000</span>
-<span class="text-on-surface-variant font-label-md">/YEAR</span>
-</div>
-</div>
-<ul class="space-y-4 mb-12 flex-grow">
-<li class="flex items-center gap-3 text-on-surface-variant">
-<span class="material-symbols-outlined text-primary-fixed text-xl">check_circle</span>
-<span class="font-body-md">All Pro Features</span>
-</li>
-<li class="flex items-center gap-3 text-on-surface-variant">
-<span class="material-symbols-outlined text-primary-fixed text-xl">check_circle</span>
-<span class="font-body-md">Unlimited PT Sessions</span>
-</li>
-<li class="flex items-center gap-3 text-on-surface-variant">
-<span class="material-symbols-outlined text-primary-fixed text-xl">check_circle</span>
-<span class="font-body-md">Personal Locker</span>
-</li>
-<li class="flex items-center gap-3 text-on-surface-variant">
-<span class="material-symbols-outlined text-primary-fixed text-xl">check_circle</span>
-<span class="font-body-md">Supplements Discount</span>
-</li>
-</ul>
-<a class="w-full border border-primary-fixed text-primary-fixed py-4 text-center font-label-md tracking-widest hover:bg-primary-fixed/10 transition-colors" href="#contact">SELECT PLAN</a>
-</div>
+
+<!-- Promo Banner & Add-on Services & Timings Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter items-stretch">
+    <!-- Left Panel: Free Diet Promo Banner & Add-on Services -->
+    <div class="space-y-6 flex flex-col justify-between">
+        <!-- Promo Banner -->
+        <div class="reveal glass-card p-6 border-l-4 border-primary-container bg-gradient-to-r from-primary-container/5 to-transparent rounded-xl flex items-center space-x-4 active">
+            <span class="material-symbols-outlined text-primary-container text-4xl font-semibold">workspace_premium</span>
+            <div>
+                <h4 class="font-bold text-white uppercase tracking-wider text-lg">Yearly Package Special Offer</h4>
+                <p class="text-on-surface-variant text-sm">Sign up for any 1 Year Membership (Male, Female, or Couple) and get <strong class="text-primary-container">1 Diet Plan completely FREE</strong>!</p>
+            </div>
+        </div>
+        
+        <!-- Add-on Services -->
+        <div class="reveal glass-card p-8 rounded-xl flex-grow space-y-6 active">
+            <h4 class="font-headline-lg text-xl uppercase tracking-wider text-white border-b border-white/5 pb-3">Special Coaching Add-Ons</h4>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <!-- Personal Trainer -->
+                <div class="space-y-2 border-r border-white/5 pr-4">
+                    <div class="flex items-center space-x-2 text-primary-fixed">
+                        <span class="material-symbols-outlined">sports_gymnastics</span>
+                        <h5 class="font-bold uppercase tracking-wider text-sm">Personal Trainer</h5>
+                    </div>
+                    <p class="text-2xl font-stats-number text-white">₹5,999<span class="text-xs text-on-surface-variant font-label-md">/MO</span></p>
+                    <p class="text-xs text-on-surface-variant font-medium">Conducted on alternate days. Complete 1-on-1 focus on posture correction, form, and target workouts with Avinash Sir.</p>
+                </div>
+                <!-- Diet Plan -->
+                <div class="space-y-2">
+                    <div class="flex items-center space-x-2 text-primary-container">
+                        <span class="material-symbols-outlined">nutrition</span>
+                        <h5 class="font-bold uppercase tracking-wider text-sm">Diet Plan</h5>
+                    </div>
+                    <p class="text-2xl font-stats-number text-white">₹1,200<span class="text-xs text-on-surface-variant font-label-md">/MO</span></p>
+                    <p class="text-xs text-on-surface-variant font-medium">Customized nutrition sheets tailored to your specific metabolism, fat loss, or muscle gain targets.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Right Panel: Timings & Batches -->
+    <div class="reveal glass-card p-8 rounded-xl flex flex-col justify-between border border-white/10 active">
+        <div>
+            <h4 class="font-headline-lg text-xl uppercase tracking-wider text-white border-b border-white/5 pb-3 mb-6">Gym Timing & Batches</h4>
+            <div class="space-y-6">
+                <!-- Gym Timing -->
+                <div class="flex items-start space-x-4">
+                    <div class="bg-primary-fixed/10 p-3 rounded-lg text-primary-fixed">
+                        <span class="material-symbols-outlined">schedule</span>
+                    </div>
+                    <div>
+                        <h5 class="font-bold text-white uppercase tracking-wider text-sm mb-1">Standard Gym Hours</h5>
+                        <p class="text-2xl font-stats-number text-primary-fixed">05:30 AM to 10:00 PM</p>
+                        <span class="inline-block mt-1 bg-white/5 text-[10px] px-2 py-0.5 rounded uppercase tracking-wider text-on-surface-variant font-semibold">Sunday Off</span>
+                    </div>
+                </div>
+                
+                <!-- Ladies Batch -->
+                <div class="flex items-start space-x-4">
+                    <div class="bg-primary-container/10 p-3 rounded-lg text-primary-container">
+                        <span class="material-symbols-outlined">face_3</span>
+                    </div>
+                    <div>
+                        <h5 class="font-bold text-white uppercase tracking-wider text-sm mb-1">Ladies Batch Slots</h5>
+                        <div class="space-y-1">
+                            <p class="text-lg font-bold text-on-surface"><span class="text-primary-container">Morning:</span> 09:30 AM to 12:00 PM</p>
+                            <p class="text-lg font-bold text-on-surface"><span class="text-primary-container">Evening:</span> 04:00 PM to 07:00 PM</p>
+                        </div>
+                        <p class="text-xs text-on-surface-variant mt-2 font-medium">Dedicated hours with female-friendly training environment and privacy.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 </div>
 </div>
 </section><section class="py-24" id="reviews">
@@ -548,7 +641,9 @@
 <span class="material-symbols-outlined text-primary-fixed text-3xl">phone</span>
 <div>
 <h4 class="font-bold text-primary-fixed uppercase tracking-wider mb-2">Call Us</h4>
-<p class="text-on-surface-variant">083900 09197</p>
+<p class="text-on-surface-variant hover:text-primary-fixed transition-colors">
+    <a href="tel:8390009197">83900 09197</a> / <a href="tel:8390019397">83900 19397</a>
+</p>
 </div>
 </div>
 <div class="flex items-start space-x-6">
@@ -560,7 +655,7 @@
 </div>
 </div>
 <div class="mt-12">
-<a class="block w-full bg-primary-fixed text-on-primary-fixed py-4 text-center font-bold tracking-widest glow-hover transition-all" href="tel:08390009197">CALL NOW</a>
+<a class="block w-full bg-primary-fixed text-on-primary-fixed py-4 text-center font-bold tracking-widest glow-hover transition-all" href="tel:8390009197">CALL NOW</a>
 </div>
 </div>
 <div class="reveal rounded-lg overflow-hidden border border-white/10 h-[280px] active">
@@ -575,27 +670,30 @@
 <form id="whatsapp-contact-form" class="space-y-6">
 <div>
 <label for="form-name" class="block font-label-md text-xs uppercase tracking-wider text-primary-fixed mb-2">Full Name</label>
-<input type="text" id="form-name" required class="w-full bg-[#131408]/50 border border-white/10 rounded-xl px-4 py-3 text-on-surface focus:border-primary-fixed focus:ring-1 focus:ring-primary-fixed transition-colors" placeholder="e.g. John Doe">
+<input type="text" id="form-name" required class="w-full bg-[#121212]/50 border border-white/10 rounded-xl px-4 py-3 text-on-surface focus:border-primary-fixed focus:ring-1 focus:ring-primary-fixed transition-colors" placeholder="e.g. John Doe">
 </div>
 <div>
 <label for="form-phone" class="block font-label-md text-xs uppercase tracking-wider text-primary-fixed mb-2">Phone Number</label>
-<input type="tel" id="form-phone" required class="w-full bg-[#131408]/50 border border-white/10 rounded-xl px-4 py-3 text-on-surface focus:border-primary-fixed focus:ring-1 focus:ring-primary-fixed transition-colors" placeholder="e.g. +91 9876543210">
+<input type="tel" id="form-phone" required class="w-full bg-[#121212]/50 border border-white/10 rounded-xl px-4 py-3 text-on-surface focus:border-primary-fixed focus:ring-1 focus:ring-primary-fixed transition-colors" placeholder="e.g. +91 9876543210">
 </div>
 <div>
 <label for="form-program" class="block font-label-md text-xs uppercase tracking-wider text-primary-fixed mb-2">Program Interest</label>
-<select id="form-program" class="w-full bg-[#131408]/50 border border-white/10 rounded-xl px-4 py-3 text-on-surface focus:border-primary-fixed focus:ring-1 focus:ring-primary-fixed transition-colors">
+<select id="form-program" class="w-full bg-[#121212]/50 border border-white/10 rounded-xl px-4 py-3 text-on-surface focus:border-primary-fixed focus:ring-1 focus:ring-primary-fixed transition-colors">
+<option value="Male Gym Membership">Male Gym Membership</option>
+<option value="Female Gym Membership">Female Gym Membership</option>
+<option value="Couple Gym Membership">Couple Gym Membership</option>
+<option value="Personal Training & Diet Guidance">Personal Training &amp; Diet Guidance</option>
 <option value="General Gym Access & Training">General Gym Access &amp; Training</option>
 <option value="Strength Training">Strength Training</option>
 <option value="Yoga & ABS">Yoga &amp; ABS</option>
 <option value="Cardio & Endurance">Cardio &amp; Endurance</option>
 <option value="Zumba Dance Fitness">Zumba Dance Fitness</option>
 <option value="CrossFit High-Intensity">CrossFit High-Intensity</option>
-<option value="Personal Training & Diet Guidance">Personal Training &amp; Diet Guidance</option>
 </select>
 </div>
 <div>
 <label for="form-message" class="block font-label-md text-xs uppercase tracking-wider text-primary-fixed mb-2">Your Goals / Message</label>
-<textarea id="form-message" rows="3" class="w-full bg-[#131408]/50 border border-white/10 rounded-xl px-4 py-3 text-on-surface focus:border-primary-fixed focus:ring-1 focus:ring-primary-fixed transition-colors" placeholder="Tell us about your fitness goals..."></textarea>
+<textarea id="form-message" rows="3" class="w-full bg-[#121212]/50 border border-white/10 rounded-xl px-4 py-3 text-on-surface focus:border-primary-fixed focus:ring-1 focus:ring-primary-fixed transition-colors" placeholder="Tell us about your fitness goals..."></textarea>
 </div>
 <button type="submit" class="w-full bg-primary-fixed text-on-primary-fixed py-4 font-bold tracking-widest glow-hover transition-all flex items-center justify-center space-x-2">
 <span>SEND ON WHATSAPP</span>
@@ -611,7 +709,10 @@
 </section>
 <!-- Footer -->
 <footer class="bg-surface dark:bg-surface-container-lowest w-full relative border-t-4 border-primary-fixed flex flex-col items-center py-stack-lg px-margin-desktop space-y-stack-md">
+<div class="flex flex-col items-center space-y-3">
+<img src="images/logo.jpg" alt="AV Fitness Hub Logo" class="h-16 w-16 object-contain rounded-full border-2 border-primary-fixed/40 shadow-lg">
 <div class="font-display-md text-display-md text-primary-fixed">AV FITNESS HUB</div>
+</div>
 <div class="flex flex-wrap justify-center gap-8 font-body-md text-body-md text-on-surface-variant">
 <a class="hover:text-primary-fixed transition-colors" href="privacy.html">Privacy Policy</a>
 <a class="hover:text-primary-fixed transition-colors" href="terms.html">Terms of Service</a>
@@ -747,6 +848,28 @@
 
         closeMenu.addEventListener('click', hideMenu);
         menuLinks.forEach(link => link.addEventListener('click', hideMenu));
+
+        // Membership selection auto-fill helper
+        function selectMembership(planName, planDetails) {
+            const programSelect = document.getElementById('form-program');
+            const messageTextArea = document.getElementById('form-message');
+            if (programSelect) {
+                programSelect.value = planName;
+            }
+            if (messageTextArea) {
+                messageTextArea.value = `I am interested in joining the ${planDetails}. Please share more details.`;
+            }
+            // Scroll to contact form smoothly
+            const contactSection = document.getElementById('contact');
+            if (contactSection) {
+                contactSection.scrollIntoView({ behavior: 'smooth' });
+            }
+            // Focus on name input
+            const nameInput = document.getElementById('form-name');
+            if (nameInput) {
+                setTimeout(() => nameInput.focus(), 800);
+            }
+        }
 
         // WhatsApp Contact Form Submission
         const contactForm = document.getElementById('whatsapp-contact-form');
